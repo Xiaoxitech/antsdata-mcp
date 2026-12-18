@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "antsdata": {
+      "type": "streamable-http",
+      "url": "https://api.antsdata.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${ANTSDATA_API_KEY}"
+      }
+    }
+  }
+}
