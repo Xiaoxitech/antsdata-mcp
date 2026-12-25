@@ -78,4 +78,4 @@ Runs consume credits at the resource price returned by `get_scraper`. `get_accou
 
 ## License
 
-Proprietary. AntsData is a hosted service; see https://antsdata.com for terms.
+The documentation and configuration in this repository are licensed under the MIT License — see [LICENSE](LICENSE). The AntsData hosted service and brand are governed by the terms at https://antsdata.com.
