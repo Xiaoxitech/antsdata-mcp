@@ -1,14 +1,34 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "com.antsdata/antsdata",
+  "name": "io.github.xiaoxitech/antsdata",
   "title": "AntsData",
-  "description": "Web scraping MCP server for AI agents: discover scrapers, submit async runs, and pull records from Amazon, TikTok, LinkedIn, YouTube, X and Google SERP.",
+  "description": "Web scraping API for AI agents: run scrapers on LinkedIn, TikTok, Amazon, X and Google SERP.",
   "version": "1.0.0",
   "websiteUrl": "https://antsdata.com",
+  "repository": {
+    "url": "https://github.com/Xiaoxitech/antsdata-mcp",
+    "source": "github",
+    "id": "1500490775"
+  },
+  "icons": [
+    { "src": "https://www.google.com/s2/favicons?domain=antsdata.com&sz=128", "mimeType": "image/png", "sizes": ["128x128"] }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://api.antsdata.com/mcp"
+      "url": "https://api.antsdata.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "AntsData API key as a Bearer token — create one at https://console.antsdata.com",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {api_key}",
+          "variables": {
+            "api_key": { "description": "AntsData API key (starts with ants_)", "isRequired": true, "isSecret": true, "format": "string" }
+          }
+        }
+      ]
     }
   ]
 }
