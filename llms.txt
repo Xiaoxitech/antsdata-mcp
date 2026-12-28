@@ -1,0 +1,27 @@
+# AntsData
+
+> AntsData 是面向 AI Agent 的网页抓取 API（按成功返回的记录计费，失败不扣费），并提供托管 MCP 服务器。
+> AntsData is a web scraping API for AI agents with a hosted MCP server. Pay per delivered record; failed runs are not charged.
+
+## 中文文档
+
+- [中文文档索引](https://github.com/Xiaoxitech/antsdata-mcp/blob/main/docs/zh/README.md)
+- [中文 README](https://github.com/Xiaoxitech/antsdata-mcp/blob/main/README.zh-CN.md)
+- [TikTok 数据接口（用户主页、视频、评论）](https://github.com/Xiaoxitech/antsdata-mcp/blob/main/docs/zh/tiktok.md)
+- [LinkedIn 数据接口（人物主页、公司页、职位、帖子）](https://github.com/Xiaoxitech/antsdata-mcp/blob/main/docs/zh/linkedin.md)
+- [Google 搜索数据接口（SERP、Maps、Shopping、News、Ads）](https://github.com/Xiaoxitech/antsdata-mcp/blob/main/docs/zh/google-serp.md)
+
+## English docs
+
+- [README](https://github.com/Xiaoxitech/antsdata-mcp/blob/main/README.md)
+- [API reference](https://antsdata.com/en/web-scraper-api/)
+- [MCP setup guide](https://antsdata.com/en/blogs/antsdata-mcp-tutorial-connect-once-pull-your-first-record/)
+
+## MCP endpoint
+
+- https://api.antsdata.com/mcp (Streamable HTTP)
+- Authorization: `Bearer <ANTSDATA_API_KEY>`
+
+## Tools (11)
+
+list_scrapers, get_scraper, submit_run, get_run, get_records, get_account_balance, submit_unlock, get_unlock, web_search, get_search_run, get_search_results
