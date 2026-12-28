@@ -1,3 +1,4 @@
+[English](README.md) | [简体中文](README.zh-CN.md)
 # AntsData MCP Server
 
 Hosted MCP server for [AntsData](https://antsdata.com) — a web scraping API for AI agents. Discover available scrapers, submit asynchronous scraping runs, and pull structured records from Amazon, TikTok, LinkedIn, YouTube, X, Google SERP and more.
